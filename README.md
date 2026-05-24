@@ -340,7 +340,7 @@ Target Encoding and SMOTE transformations are isolated strictly inside the pipel
 
 | Service | URL | Status |
 |---|---|---|
-| **Streamlit dashboard**  | https://telechurn-streamlit.thankfulsand-f5821563.eastus.azurecontainerapps.io | ✅ |
+| **Streamlit dashboard**  | https://telechurn-fex.streamlit.app | ✅ |
 | **Flask REST API** | https://telechurn-flask.thankfulsand-f5821563.eastus.azurecontainerapps.io | ✅ |
 
 
